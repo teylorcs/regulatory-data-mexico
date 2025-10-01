@@ -13,12 +13,14 @@ The main mission of this work was to transform fragmented public data into struc
 Imagine a company entering the Mexican market: our database allows quickly identifying senators, deputies, and chiefs of staff responsible for specific legislation—saving time, avoiding errors, and increasing efficiency in government interactions.
 
 **2. Objective**
+
 Build a complete and reliable database of legislative contacts in Mexico, including senators, deputies, and chiefs of staff.
 Ensure standardization, traceability, and verification of data.
 Document the entire data collection and validation process clearly, showing analytical rigor and professional methodology.
 This project is not just about data: it is about transforming open information into actionable, high-value intelligence.
 
 **3. Data Sources**
+
 Primary (official)
 Mexican open government portals (Transparency Law and Public Data Portals)
 Official legislative APIs for maximum reliability
